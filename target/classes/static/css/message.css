@@ -1,0 +1,65 @@
+/* ================= MESSAGE PAGE ================= */
+
+.message-container {
+    max-width: 750px;
+    margin-top: 70px;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+/* ---------- Romantic Frame ---------- */
+.romantic-frame {
+    position: relative;
+    padding: 40px 35px;
+    border-radius: 30px;
+
+    /* Soft glass look */
+    background: rgba(255, 255, 255, 0.35);
+    backdrop-filter: blur(8px);
+
+    /* Romantic border */
+    border: 3px solid rgba(255, 105, 180, 0.6);
+
+    /* Glow & depth */
+    box-shadow:
+        0 0 0 6px rgba(255, 182, 193, 0.35),
+        0 20px 40px rgba(255, 20, 147, 0.25);
+
+    text-align: center;
+}
+
+/* Decorative hearts on frame */
+.romantic-frame::before,
+.romantic-frame::after {
+    content: "❤";
+    position: absolute;
+    font-size: 26px;
+    color: #ff1493;
+    opacity: 0.65;
+}
+
+.romantic-frame::before {
+    top: -18px;
+    left: 22px;
+}
+
+.romantic-frame::after {
+    bottom: -18px;
+    right: 22px;
+}
+
+/* ---------- Title ---------- */
+.message-title {
+    font-size: 30px;
+    margin-bottom: 22px;
+    color: #c71585;
+}
+
+/* ---------- Message Text ---------- */
+.message-text {
+    font-size: 18px;
+    line-height: 1.2;
+    color: #333;
+    margin-bottom: 30px;
+}
